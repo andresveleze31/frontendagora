@@ -1,0 +1,1 @@
+export const backendUrl = "https://agorasoftback.onrender.com/api";
